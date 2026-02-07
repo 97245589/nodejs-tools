@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "pkg": "^5.8.1"
+  },
+  "scripts": {
+    "pkg": "pkg ./build.js --targets node16-win-x64"
+  }
+}
